@@ -25,7 +25,7 @@ Sürekli öğrenmeyi, donanım ve yazılımı bir araya getirmeyi seven bir müh
 
 ### 📂 Öne Çıkan Projelerim
 
-* 📍 **Raspberry Pi ile Kestirimci Bakım Sistemi:** Sensör verilerini toplayarak sistem durumunu analiz eden donanım/yazılım projesi.
+* 📍 **[Raspberry Pi ile Kestirimci Bakım Sistemi](https://github.com/mustafacoskun0/raspberry-pi-kestirimci-bakim):** Sensör verilerini toplayarak sistem durumunu analiz eden donanım/yazılım projesi.
 * 📍 **Kotlin Tabanlı IoT Mobil Uygulaması:** IoT cihazlarıyla haberleşen ve verileri işleyen Android projesi.
 
 ---
